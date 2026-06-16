@@ -1,7 +1,7 @@
-👋 Hi, I’m a Data Scientist
-I am a Data Scientist focused on building end-to-end machine learning systems that turn data into reliable predictions and actionable insights.
-I work across the full data science workflow — from raw data to deployment-ready models — with a strong emphasis on data quality, feature engineering, model performance, and interpretability.
-My approach is industry-agnostic: I apply machine learning methods to solve problems across different domains by adapting to the structure and nature of the data.
+# 👋 Hi, I’m a Data Scientist
+- I am a Data Scientist focused on building end-to-end machine learning systems that turn data into reliable predictions and actionable insights.
+- I work across the full data science workflow — from raw data to deployment-ready models — with a strong emphasis on data quality, feature engineering, model performance, and interpretability.
+- My approach is industry-agnostic: I apply machine learning methods to solve problems across different domains by adapting to the structure and nature of the data.
 
 🧠 What I Do
 I work on the complete data science lifecycle:
