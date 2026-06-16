@@ -59,7 +59,7 @@ I am continuously improving in:
 - Decision support systems
 - Data-driven automation
 # 📫 Connect With Me
-GitHub: [https://github.com/NedRaph](url)
-Email: [nedraphochieng@gmail.com](url)
+- GitHub: [https://github.com/NedRaph](url)
+- Email: [nedraphochieng@gmail.com](url)
 # ⭐ Closing Note
 I focus on building machine learning solutions that are practical, interpretable, and transferable across domains. My strength lies in adapting core data science principles to solve diverse real-world problems.
